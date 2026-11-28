@@ -1,4 +1,4 @@
-.nav {
+/*.nav {
     display: flex;
     flex-wrap: wrap;
     justify-content: right;
@@ -11,6 +11,43 @@
 
 .nav a:visited, a:visited, .nav a {
     color: black;
+}*/
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding: 15px;
+}
+
+.menu {
+    display: block;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: black;
+    margin: 6px 0px;
+}
+
+.nav-items {
+    display: none;
+    flex-direction: column;
+    text-align: right;
+    width: 100%;
+    background-color: white;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-items.active {
+   display: flex;
 }
 
 header h1 {
@@ -136,9 +173,105 @@ header h1 {
     font-size: 1.3rem;
 }
 
+/*---------------------------------------------- Bugs ----------------------------------------------*/
+.bugsintro h1 {
+    display: grid;
+    text-align: center;
+    font-size: 2.3rem;
+    text-decoration: underline;
+}
+
+.bugsintro p {
+    display: grid;
+    text-align: center;
+}
+
+.accordion {
+    width: 100%;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #ddd;
+}
+
+.accordion-header {
+    width: 100%;
+    padding: 18px;background-color: #f5f5f5;
+    border: none;
+    text-align: left;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordion-header:hover {
+    background-color: #e8e8e8;
+}
+
+.accordion-content {
+    display: none;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+.accordion-content.active {
+    display: block;
+}
+
+.icon {
+    font-size: 22px;
+}
+
+/*------------------------------------------- Testimonals ------------------------------------------*/
+.allTestimonals section {
+    border: 2px solid #095B0E;
+    background-color: #fdfcdd;
+    margin: 30px 0px;
+    font-size: 1.2rem;
+    padding: 0px 20px;
+}
+
+.introTestimonal {
+    display: grid;
+    text-align: center;
+    font-size: 1.7rem;
+}
+
+/*------------------------------------------- Contact Us -----------------------------------------------*/
+.introContact {
+    display: grid;
+    text-align: center;
+    font-size: 2.3rem;
+    color:#095B0E;
+    text-decoration: underline;
+    text-decoration-color: #095B0E;
+}
+.contactPage {
+    font-size: 1.5rem;
+    border: 3px solid #095B0E;
+    padding-top: 10px;
+    background-color: #fdfcdd;
+    text-align: center;
+}
 
 /* ------------------------------------------ Media Query ------------------------------------------*/
 @media screen and (min-width: 900px) {
+    /*-------------------------- Nav ------------------------*/
+    .menu {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        width: auto;
+        gap: 30px;
+    }
     /* ------------------------ Home ------------------------*/
     .mission-statement {
         display: grid;

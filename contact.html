@@ -15,18 +15,34 @@
     <header>
         
         <nav class = "nav">
-            <ul class = "nav_item"><a href = "index.html">Home</a></ul>
-            <ul class = "nav_item"><a href = "services.html">Services</a></ul>
-            <ul class = "nav_item"><a href = "bugs.html">Bugs</a></ul>
-            <ul class = "nav_item"><a href = "testimonials.html">Testimonials</a></ul>
-            <ul class = "nav_item"><a href = "contact.html"  class = "active">Contact</a></ul>
+
+            <button class = "menu" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class = "nav-items">
+                <li><a href = "index.html">Home</a></li>
+                <li><a href = "services.html">Services</a></li>
+                <li><a href = "bugs.html">Bugs</a></li>
+                <li><a href = "testimonials.html">Testimonials</a></li>
+                <li><a href = "contact.html" class = "active">Contact</a></li>
+            </ul>
         </nav>
 
         <h1>BestGuard Termite & Pest Control</h1>
     
     </header>
-</body>
 <main>
-    <h2>Contact Us</h2>
+    <h2 class = "introContact">Contact Us</h2>
+
+    <address class = "contactPage">
+            Email us at: <a href="mailto:bestguardpc@gmail.com">bestguardpc@gmail.com</a>
+            <p>Call us at: <a href="tel:+14433432162">(443) 343-2162</a> or <a href="tel:+14103848491">(410) 384-8491</a></p>
+    </address>
+
 </main>
+    <script src = "js/nav.js"></script>
+</body>
 </html>
