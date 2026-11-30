@@ -66,7 +66,7 @@ header h1 {
     font-family: 'IM Fell Great Primer', 'Plus Jakarta Sans', Lora, 'Times New Roman', Times, serif;
 }
 
-/* Footer */
+/* ----------------------------------------- Footer -------------------------------------------*/
 .contact-info {
     display: flex;
     background-color: #095B0E;
@@ -189,6 +189,7 @@ header h1 {
 .bugsintro p {
     display: grid;
     text-align: center;
+    font-size: 1.2rem;
 }
 
 .accordion {
@@ -196,12 +197,13 @@ header h1 {
 }
 
 .accordion-item {
-    border-bottom: 1px solid #ddd;
+    border-bottom: 2px solid #095B0E;
 }
 
 .accordion-header {
     width: 100%;
-    padding: 18px;background-color: #f5f5f5;
+    padding: 18px;
+    background-color: #fdfcdd;
     border: none;
     text-align: left;
     font-size: 18px;
@@ -214,7 +216,8 @@ header h1 {
 }
 
 .accordion-header:hover {
-    background-color: #e8e8e8;
+    background-color: #095B0E;
+    color:#fdfcdd;
 }
 
 .accordion-content {
@@ -223,12 +226,29 @@ header h1 {
     line-height: 1.6;
 }
 
+.accordion-item img {
+    flex: 1;
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
 .accordion-content.active {
     display: block;
 }
 
+
 .icon {
     font-size: 22px;
+}
+
+.accordion-img img{
+    width: 50%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    padding-left: 150px;
 }
 
 /*------------------------------------------- Testimonals ------------------------------------------*/
@@ -306,6 +326,7 @@ header h1 {
         width: 40px;
         height: 40px;
         cursor: pointer;
+        margin-bottom: 10px;
     }
 
     .iterate button:hover {
@@ -410,4 +431,33 @@ header h1 {
         transform: translateX(25%) scale(0.75);
     }
     
+    /*-------------------------------------------- Bugs --------------------------------------------*/
+    .split {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        margin-left: 10rem;
+        padding: 10px;
+    }
+
+    .accordion-text {
+        flex: 1;
+    }
+
+    .accordion-img {
+        flex: 1;
+    }
+
+    .accordion-img img{
+        width: 50%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+        padding-left: 150px;
+    }
+
+    .accordion-img figcaption {
+        text-align: center;
+    }
 }
