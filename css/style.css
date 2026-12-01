@@ -105,6 +105,10 @@ header h1 {
     background-color: #fdfcdd;
 }
 
+.more p{
+    margin: 0.5rem;
+}
+
 .service-type h3 {
     display: grid;
     text-align: center;
@@ -204,6 +208,7 @@ header h1 {
     width: 100%;
     padding: 18px;
     background-color: #fdfcdd;
+    color:#095B0E;
     border: none;
     text-align: left;
     font-size: 18px;
@@ -215,9 +220,20 @@ header h1 {
     align-items: center;
 }
 
+.accordion-header .name {
+   text-decoration: underline;
+    text-decoration-color:#095B0E;
+}
+
+
 .accordion-header:hover {
     background-color: #095B0E;
-    color:#fdfcdd;
+    color:#fdfcdd;  
+}
+
+.accordion-header:hover > .name {
+    text-decoration: underline;
+    text-decoration-color:#fdfcdd;
 }
 
 .accordion-content {
