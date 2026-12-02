@@ -153,6 +153,10 @@ header h1 {
     display: block;
     margin: 0px auto;
 }
+
+.mission-statement h3, .mission-statement p {
+    text-align: center;
+}
 /* Services */
 .services h2 {
     display: grid;
@@ -264,7 +268,11 @@ header h1 {
     height: auto;
     display: block;
     border-radius: 8px;
-    padding-left: 150px;
+    margin: auto;
+}
+
+.accordion-img figcaption {
+    text-align: center;
 }
 
 /*------------------------------------------- Testimonals ------------------------------------------*/
@@ -416,9 +424,13 @@ header h1 {
     }
 
     .mission-statement img {
-        width: 100%;
+        width: 95%;
         height: auto;
         display: block;
+    }
+
+    .mission-statement h3, .mission-statement p {
+        text-align: center;
     }
 
     /*----------------------- Testimonial ----------------------*/
@@ -470,7 +482,7 @@ header h1 {
         height: auto;
         display: block;
         border-radius: 8px;
-        padding-left: 150px;
+        margin: auto;
     }
 
     .accordion-img figcaption {
