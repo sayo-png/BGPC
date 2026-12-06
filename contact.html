@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IM+Fell+Great+Primer:ital@0;1&family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
 
-    <title>Document</title>
+    <title>Contact Us</title>
 </head>
 <body>
     <header>
@@ -25,7 +25,7 @@
             <ul class = "nav-items">
                 <li><a href = "index.html">Home</a></li>
                 <li><a href = "services.html">Services</a></li>
-                <li><a href = "bugs.html">Bugs</a></li>
+                <li><a href = "pests.html">Pests</a></li>
                 <li><a href = "testimonials.html">Testimonials</a></li>
                 <li><a href = "contact.html" class = "active">Contact</a></li>
             </ul>
@@ -37,12 +37,60 @@
 <main>
     <h2 class = "introContact">Contact Us</h2>
 
-    <address class = "contactPage">
-            Email us at <a href="mailto:bestguardpc@gmail.com">bestguardpc@gmail.com</a>
-            <p>Call us at <a href="tel:+14433432162">(443) 343-2162</a> or <a href="tel:+14103848491">(410) 384-8491</a></p>
-    </address>
+    <!-- modify this form HTML and place wherever you want your form -->
+    <form
+    action="https://formspree.io/f/mdezopon"
+    method="POST"
+    class="form-grid"
+    id="form"
+    >
+    <div class="firstName">
+    <label>
+        First Name:
+        <input type="text" name="first-name" required>
+    </label>
+    </div>
+
+    <div class="lastName">
+    <label>
+        Last Name:
+        <input type="text" name="last-name" required>
+    </label>
+    </div>
+
+    <div class="emailAddr">
+    <label>
+        Email:
+        <input type="email" name="email" required>
+    </label>
+    </div>
+
+    <div class="phoneNum">
+    <label>
+        Phone Number (optional):
+        <input type="tel" name="phone number">
+    </label>
+    </div>
+
+    <div class="messageText">
+    <label>
+        Your message:
+        <textarea name="message" rows = "6" required></textarea>
+    </label>
+    </div>
+
+    <button type="submit" class="submitButton">Send</button>
+    </form>
+
+    <footer class = "contact-info">
+        <address>
+            Contact us at: <a href="mailto:bestguardpc@gmail.com">bestguardpc@gmail.com</a>
+            <p>Phone: <a href="tel:+14433432162">(443) 343-2162</a> or <a href="tel:+14103848491">(410) 384-8491</a></p>
+        </address>
+    </footer>
 
 </main>
     <script src = "js/nav.js"></script>
+    <script src = "js/resetForm.js"></script>
 </body>
 </html>
