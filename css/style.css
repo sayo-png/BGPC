@@ -1,13 +1,30 @@
+/*------------------------------------------------ Main -----------------------------------------------*/
+.skip {
+    position: absolute;
+    top: -60px;
+    left: 0;
+}
+
+#skip:focus {
+    top: 0;
+}
 /*------------------------------------------------ Nav ------------------------------------------------*/
 a:visited {
     color: black;
- }
+}
 
 .nav {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
     padding: 15px;
+}
+
+.activePage:visited, .activePage {
+    color:#095B0E;
+    text-decoration: underline;
+    text-decoration-color: #095B0E;
+    font-weight: bolder;
 }
 
 .menu {
@@ -36,6 +53,10 @@ a:visited {
     padding: 0;
     margin: 0;
 
+}
+
+.nav-item a:active, .nav-item a:visited {
+    font-weight: bolder;
 }
 
 .nav-items.active {
@@ -185,6 +206,16 @@ header h1 {
 
 .about-us-text {
     font-size: 1.3rem;
+}
+
+.contactService {
+    color:#095B0E;
+    text-decoration: underline;
+    text-decoration-color: #095B0E;
+}
+
+.contactService:visited {
+    color: #095B0E;;
 }
 
 /*---------------------------------------------- Bugs ----------------------------------------------*/
@@ -421,26 +452,32 @@ form input{
     gap: 2rem;
 }
 
-/*--------------------------------------- Thank you ---------------------------------------*/
-.buttonsTY {
+/*--------------------------------------- 404 Error ---------------------------------------*/
+.buttonsReroute {
     display: flex;
     flex-wrap: wrap;
-    gap: 2rem;
     justify-content: center;
+    gap: 20px;
 }
 .nav-button {
     width: auto;
     height: auto;
-    font-size: clamp(2rem, 4rem, 3rem);
+    font-size: clamp(3rem, 3rem, 5rem);
     border: 3px solid #095B0E;
     background-color: #fdfcdd;
     color:#095B0E;
-    margin: auto;
+    width: fit-content;
+    height: fit-content;
 }
 
-.TYintro h1, .TYintro p {
+.error h1, .error h2{
+    display: grid;
     text-align: center;
-    font-size: 2rem;
+}
+
+.error img {
+    width: 100%;
+    height: 100%;
 }
 
 /* ------------------------------------------ Media Query ------------------------------------------*/
@@ -476,8 +513,12 @@ form input{
     }
 
 
-    .nav-items a:visited, a:visited, .nav-items a {
+    a:visited {
         color: black;
+    }
+
+    .activePage:visited, .activePage {
+        font-weight: bolder;
     }
     /* ------------------------ Home ------------------------*/
     .mission-statement {
@@ -576,7 +617,7 @@ form input{
         font-size: 1.4rem;
     }
 
-    /*--------------------------------------- Contact Us --------------------------------------*/
+    /*-------------------------------------- Contact Us --------------------------------------*/
 
     form {
          display: grid;
@@ -590,4 +631,18 @@ form input{
         width: 100%;
         box-sizing: border-box;
     }
+
+    /*--------------------------------------- Error ---------------------------------------*/
+    .formatError {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .buttonsReroute {
+        display: flex;
+        flex-wrap: wrap;
+        align-content: center;
+        row-gap: 20px;
+
+    } 
 }

@@ -13,26 +13,27 @@
 </head>
 
 <body>
-    <header>
+    <header>        
         <h1>404 Error</h1>
-        
-        <nav class = "nav">
-            <ul class = "nav_item"><a href = "index.html">Home</a></ul>
-            <ul class = "nav_item"><a href = "services.html">Services</a></ul>
-            <ul class = "nav_item"><a href = "pests.html">Pests</a></ul>
-            <ul class = "nav_item"><a href = "testimonials.html">Testimonials</a></ul>
-            <ul class = "nav_item"><a href = "contact.html">Contact</a></ul>
-        </nav>
-
-        <h1>BestGuard Termite & Pest Control</h1>
     </header>
 
-     <main id = "error">
+     <main class = "error">
         
-        <h1>Error 404</h1>
-        <h1>Page does not exist.</h1>
-        <h2>Click on the pages available from the navigation.</h2>
-        <img src = "img/errorBug.jpg" alt = "404 error picture" width = 30% height="30%">
+        <h1>This page does not exist.</h1>
+        <h2>Click a button to navigate to the page.</h2>
+        <section class = "formatError">
+            <div>
+                <img src = "img/errorBug.jpg" alt = "404 error picture" width = 30% height="30%">
+            </div>
+            
+            <div class = buttonsReroute>
+                <button id="homeButton" class="nav-button">Home</button>
+                <button id="servicesButton" class="nav-button">Services</button>
+                <button id="pestButton" class="nav-button">Pests</button>
+                <button id = "testimonialButton" class="nav-button">Testimonials</button>
+                <button id="contactButton" class="nav-button">Contact Us</button>
+            </div>
+        </section>
     </main>
-    <script src = "js/nav.js"></script>
+    <script src = "js/reroute.js"></script>
 </body>
