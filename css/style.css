@@ -513,7 +513,7 @@ form input{
     }
 
 
-    a:visited, .nav a {
+    a:visited {
         color: black;
     }
 
